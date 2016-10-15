@@ -49,7 +49,7 @@ async def get_current_block():
 
     :rtype: dict
     """
-    # Here we request for the path blockchain/block/N
+    # Here we request for the path blockchain/current
     return await bma.blockchain.Current(BMAEndpoint.from_inline(BMA_ENDPOINT).conn_handler()) \
         .get(AIOHTTP_SESSION)
 
