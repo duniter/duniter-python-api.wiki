@@ -1,4 +1,4 @@
-To send a certification, you need to get informations about the last block.
+To send a certification, you need to get information about the last block.
 
 You also need to create two documents:
 
