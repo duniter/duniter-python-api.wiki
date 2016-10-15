@@ -2,7 +2,7 @@ To send a certification, you need to get informations about the last block.
 
 You also need to create two documents:
 
-* A SeffCertification document of the certified pubkey
+* A SelfCertification document of the certified pubkey
 * A Certification document containing informations from the SelfCertification
 
 You will need the credentials (salt and password) of the certifier. Those credentials should be kept secret.
