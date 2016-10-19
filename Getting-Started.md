@@ -1,5 +1,3 @@
-Welcome to the duniter-python-api wiki!
-
 ### Getting Started:
 
 ```python
