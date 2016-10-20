@@ -45,6 +45,9 @@ salt, password = open(CREDENTIALS_FILE_PATH).readlines()[:2]
 
 # save keys in a file in json format
 SigningKey(salt, password).save(PRIVATE_KEYS_FILE_PATH)
+
+# document saved
+print("Private keys saved in %s" % CREDENTIALS_FILE_PATH)
 ```
 
 
