@@ -31,12 +31,12 @@ from duniterpy.key import SigningKey
 # Credentials should be prompted or kept in a separate secure file
 # create a file with the salt on the first line and the password on the second line
 # the script will load them from the file
-CREDENTIALS_FILE_PATH = "/home/vit/credentials.txt"
+CREDENTIALS_FILE_PATH = "/home/username/credentials.txt"
 
 # WARNING : Hide this file in a safe and secure place
 # If one day you forget your credentials,
 # you'll have to use one of your private keys instead
-PRIVATE_KEYS_FILE_PATH = "/home/vit/duniter_account_private_keys.txt"
+PRIVATE_KEYS_FILE_PATH = "/home/username/duniter_account_private_keys.txt"
 
 ################################################
 
