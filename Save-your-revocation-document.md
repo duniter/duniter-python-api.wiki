@@ -28,15 +28,15 @@ BMA_ENDPOINT = "BASIC_MERKLED_API cgeek.fr 9330"
 # Credentials should be prompted or kept in a separate secure file
 # create a file with the salt on the first line and the password on the second line
 # the script will load them from the file
-CREDENTIALS_FILE_PATH = "/home/username/credentials.txt"
+CREDENTIALS_FILE_PATH = "/home/vit/credentials.txt"
 
 # Public key of the revoked identity account
-PUBKEY = "RdrHvL179Rw62UuyBrqy2M1crx7RPajaViBatS59EGS"
+PUBKEY = "XXXXXXXX"
 
 # WARNING : Hide this file in a safe and secure place
 # If one day you forget your credentials,
 # you'll have to use your private key instead
-REVOKE_DOCUMENT_FILE_PATH = "/home/username/duniter_account_revoke_document.txt"
+REVOKE_DOCUMENT_FILE_PATH = "/home/vit/duniter_account_revoke_document.txt"
 
 ################################################
 
@@ -110,7 +110,6 @@ async def get_revoke_document(self_certification, salt, password):
     document = Revocation(PROTOCOL_VERSION, self_certification.currency, self_certification.pubkey, "")
 
     key = SigningKey(salt, password)
-
     document.sign(self_certification, [key])
     return document.signed_raw(self_certification)
 
@@ -125,10 +124,10 @@ async def main():
     self_cert_document = await get_self_certification_document(current_block['currency'], PUBKEY)
 
     # load credentials from a text file
-    credentials = open(CREDENTIALS_FILE_PATH).readlines()
+    salt, password = open(CREDENTIALS_FILE_PATH).readlines()
 
     # get the revoke document
-    revoke_document = await get_revoke_document(self_cert_document, credentials[0], credentials[1])
+    revoke_document = await get_revoke_document(self_cert_document, salt, password)
 
     # save revoke document in a file
     fp = open(REVOKE_DOCUMENT_FILE_PATH, 'w')
