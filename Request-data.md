@@ -1,4 +1,4 @@
-In this first tutorial, we will show you how to use `aiohttp` and `asyncio` to send requests to the duniter node.
+In this tutorial, we will show you how to use `aiohttp` and `asyncio` to send requests to the duniter node.
 
 ```python
 import asyncio
