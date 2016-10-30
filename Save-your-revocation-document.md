@@ -8,7 +8,7 @@ And if you loose your credentials AND your private keys ? How to prove that this
 
 May be one day, this revocation document, which is signed, can be use to transfer all the money of the old account to another one...
 
-To make it short, this document might be very important in the future, so save it in a secure place, (apart from your private keys) !
+_To make it short, this document might be very important in the future, so save it in a secure place, (apart from your private keys) !_
 
 ```python
 import asyncio
@@ -28,7 +28,7 @@ BMA_ENDPOINT = "BASIC_MERKLED_API cgeek.fr 9330"
 # Credentials should be prompted or kept in a separate secure file
 # create a file with the salt on the first line and the password on the second line
 # the script will load them from the file
-CREDENTIALS_FILE_PATH = "/home/vit/credentials.txt"
+CREDENTIALS_FILE_PATH = "/home/username/.credentials.txt"
 
 # Public key of the revoked identity account
 PUBKEY = "XXXXXXXX"
@@ -36,7 +36,7 @@ PUBKEY = "XXXXXXXX"
 # WARNING : Hide this file in a safe and secure place
 # If one day you forget your credentials,
 # you'll have to use your private key instead
-REVOKE_DOCUMENT_FILE_PATH = "/home/vit/duniter_account_revoke_document.txt"
+REVOKE_DOCUMENT_FILE_PATH = "/home/username/.duniter_account_revoke_document.txt"
 
 ################################################
 
