@@ -2,11 +2,11 @@ What will you do if your credentials are stolen ?
 
 What will you do if your private keys are stolen ?
 
-May be you want to use a revocation document to close your account !
+May be you want to use a signed revocation document to close your account !
 
 And if you loose your credentials AND your private keys ? How to prove that this account was yours ?
 
-May be one day, this revocation document, which is signed, can be use to transfer all the money of the old account to another one...
+May be one day, this revocation document, which is signed, can be used to transfer all the money of the old account to another one...
 
 _To make it short, this document might be very important in the future, so save it in a secure place, (apart from your private keys) !_
 
